@@ -13,7 +13,7 @@ en_GB.utf8
 POSIX
 ```
 
-To generate new locales, run `sudo dpkg-reconfigure locales` and select any other desired locales. **Important**: be sure to select UTF-8 as is the preferred encoding.
+To generate new locales, run `sudo dpkg-reconfigure locales` and select any other desired locales. This is a [useful list](http://www.localeplanet.com/icu/iso639.html) of ISO 639 language codes. **Important**: be sure to select UTF-8 as this is the preferred encoding. 
 
 For example, on an RPi with many locales installed, `locale -a` would output something like this:
 
