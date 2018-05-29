@@ -38,8 +38,8 @@ The following translations are currently maintained by the project:
 
 * français
 * italiano
-* Português (in progress)
-* svenska (in progress)
+* Português
+* svenska
 
 A short list of desired translations include:
 
