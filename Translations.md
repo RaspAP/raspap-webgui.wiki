@@ -36,6 +36,7 @@ Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEP
 
 The following translations are currently maintained by the project: 
 
+* Deutsche 
 * Français
 * Italiano
 * Português
@@ -51,7 +52,6 @@ A short list of desired translations include:
 * Türkçe
 * Indonesian
 * Español
-* Deutsche
 * Tiếng Việt
 
 We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator (see below).
