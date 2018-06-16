@@ -36,7 +36,7 @@ Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEP
 
 The following translations are currently maintained by the project: 
 
-* Deutsche 
+* Deutsch
 * Français
 * Italiano
 * Português
