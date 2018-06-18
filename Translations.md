@@ -30,7 +30,7 @@ pt_BR.utf8		# Portuguese language, Brazil,      UTF-8 encoding
 POSIX			# fall-back, ASCII encoding, same as C
 ```
 
-Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEPT_LANGUAGE` string and use this to load your desired language in the UI. 
+Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEPT_LANGUAGE` string and use this to load your desired language in the UI. Alternatively, you can also select a different language from the  **Language** tab in the **System** menu.
 
 ### Supported languages 
 
