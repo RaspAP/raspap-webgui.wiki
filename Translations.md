@@ -41,6 +41,7 @@ The following translations are currently maintained by the project:
 * Italiano
 * Português
 * Svenska
+* Nederlands
 
 A short list of desired translations include:
 
