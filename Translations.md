@@ -42,13 +42,12 @@ The following translations are currently maintained by the project:
 * Português
 * Svenska
 * Nederlands
+* 简体中文 (Chinese simplified) 
 
 A short list of desired translations include:
-
-* 中文手册 
+ 
 * 한국어
 * 日本語
-* 繁體中文
 * Русский
 * Türkçe
 * Indonesian
