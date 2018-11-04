@@ -32,7 +32,7 @@ POSIX			# fall-back, ASCII encoding, same as C
 
 Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEPT_LANGUAGE` string and use this to load your desired language in the UI. Alternatively, you can also select a different language from the  **Language** tab in the **System** menu.
 
-![](https://i.imgur.com/axkMYxc.png)
+![](https://i.imgur.com/mvB1lXf.png)
 
 ### Supported languages 
 
@@ -44,14 +44,14 @@ The following translations are currently maintained by the project:
 * Português
 * Svenska
 * Nederlands
-* 简体中文 (Chinese simplified) 
+* 简体中文 (Chinese simplified)
+* Čeština
 
 A short list of desired translations include:
  
 * 한국어
 * 日本語
 * Русский
-* Čeština
 * Türkçe
 * Indonesian
 * Español
