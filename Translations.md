@@ -46,12 +46,12 @@ The following translations are currently maintained by the project:
 * Nederlands
 * 简体中文 (Chinese simplified)
 * Čeština
+* Русский
 
 A short list of desired translations include:
  
 * 한국어
 * 日本語
-* Русский
 * Türkçe
 * Indonesian
 * Español
