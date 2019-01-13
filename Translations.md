@@ -47,6 +47,7 @@ The following translations are currently maintained by the project:
 * 简体中文 (Chinese simplified)
 * Čeština
 * Русский
+* Español
 
 A short list of desired translations include:
  
@@ -54,7 +55,6 @@ A short list of desired translations include:
 * 日本語
 * Türkçe
 * Indonesian
-* Español
 * Tiếng Việt
 
 We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator (see below).
