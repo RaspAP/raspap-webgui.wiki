@@ -38,30 +38,18 @@ Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEP
 
 The following translations are currently maintained by the project: 
 
-| Language  | Locale| 
+| Language | Locale | 
 |---|---|
-| Deutsch  |   |
-| Français  |   |
-| Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-|  Italiano |   |
-
-* Deutsch
-* Français
-* Italiano
-* Português
-* Svenska
-* Nederlands
-* 简体中文 (Chinese simplified)
-* Čeština
-* Русский
-* Español
+| Deutsch  | de_DE.UTF-8 |
+| Français  | fr_FR.UTF-8 |
+| Italiano | it_IT.UTF-8 |
+| Português | pt_BR.UTF-8 |
+| Svenska | sv_SE.UTF-8 |
+| Nederlands | nl_NL.UTF-8 |
+| 简体中文 (Chinese simplified) | zh_CN.UTF-8 |
+| Čeština | cs_CZ.UTF-8 |
+| Русский | ru_RU.UTF-8 |
+| Español | es_MX.UTF-8 |
 
 A short list of desired translations include:
  
