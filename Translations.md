@@ -50,6 +50,8 @@ The following translations are currently maintained by the project:
 | Čeština | cs_CZ.UTF-8 |
 | Русский | ru_RU.UTF-8 |
 | Español | es_MX.UTF-8 |
+| Finnish | fi_FI.UTF-8 |
+| Sinhala | si_LK.UTF-8 |
 
 A short list of desired translations include:
  
