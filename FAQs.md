@@ -84,7 +84,7 @@ Yes, the [nodogsplash project](https://github.com/nodogsplash/nodogsplash) works
 
 The nodogsplash `GatewayInterface` should be set to the interface RaspAP runs on (`wlan0` is used by the Quick Installer). You will also need to change the `GateWayAddress` to `10.3.141.1`. 
 
-` sudo vim /etc/nodogsplash/nodogsplash.conf`
+` sudo nano /etc/nodogsplash/nodogsplash.conf`
 
 ```# Parameter: GatewayInterface
 # Default: NONE
