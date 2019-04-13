@@ -2,3 +2,4 @@
 * [Home](Home)
 * [FAQs](FAQs)
 * [Translations](Translations)
+* [Reporting issues](Reporting-issues)
