@@ -57,7 +57,7 @@ A short list of desired translations include:
  
 * 한국어
 * 日本語
-* Türk Dili
+* Türkçe
 * Indonesian
 * Tiếng Việt
 
