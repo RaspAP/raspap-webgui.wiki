@@ -52,12 +52,12 @@ The following translations are currently maintained by the project:
 | Español | es_MX.UTF-8 |
 | Finnish | fi_FI.UTF-8 |
 | Sinhala | si_LK.UTF-8 |
+| Türkçe  | tr_TR.UTF-8 |
 
 A short list of desired translations include:
  
 * 한국어
 * 日本語
-* Türkçe
 * Indonesian
 * Tiếng Việt
 
