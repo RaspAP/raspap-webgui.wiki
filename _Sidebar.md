@@ -3,3 +3,4 @@
 * [FAQs](FAQs)
 * [Translations](Translations)
 * [Reporting issues](Reporting-issues)
+* [HTTPS support](HTTPS--support)
