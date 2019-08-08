@@ -62,6 +62,7 @@ sudo nano /etc/lighttpd/lighttpd.conf
 ```
 ... and add the following block to enable SSL with your new certificate:
 ```
+server.modules += ("mod_openssl")
 $SERVER["socket"] == ":443" {
   ssl.engine = "enable"
   ssl.pemfile = "/etc/lighttpd/ssl/raspap.local.pem"
