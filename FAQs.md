@@ -153,7 +153,7 @@ network={
 ```
 
 ### <a name="interfaces"></a>Can I use wlan0 and wlan1 rather than eth0 for my AP?
-The short answer is yes. In this scenario, you may wish to use the built-in wlan0 interface with a USB wlan1 connection, rather than wired ethernet (eth0). This is partly supported by RaspAP, although you will need to make two small updates.
+The short answer is yes. In this scenario, you may wish to use the built-in `wlan0` interface as the AP with a USB `wlan1` connection as the client, rather than wired ethernet (`eth0`). This is partly supported by RaspAP, although you will need to make two small updates.
 
 Change the following setting in `includes/config.php` to `wlan1`:
 ```
@@ -162,6 +162,11 @@ define('RASPI_WIFI_CLIENT_INTERFACE', 'wlan1')
 
 ...add the following to `/etc/dhcpcd.conf`:
 ```
+interface wlan0
+static ip_address=10.3.141.1/24
+static domain_name_servers=1.1.1.1
 nohook wpa_supplicant
 ```
 ...and finally restart hostapd.
+
+**Important:** Take note that it's possible to overwrite manual changes to `dhcpcd.conf` with RaspAP's [default configuration](https://github.com/billz/raspap-webgui/tree/master/config) depending on which settings you modify in the UI. 
