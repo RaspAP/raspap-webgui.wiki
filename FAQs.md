@@ -169,4 +169,6 @@ nohook wpa_supplicant
 ```
 ...and finally restart hostapd.
 
-**Important:** Take note that it's possible to overwrite manual changes to `dhcpcd.conf` with RaspAP's [default configuration](https://github.com/billz/raspap-webgui/tree/master/config) depending on which settings you modify in the UI. 
+**Important:** Take note that it's possible to overwrite your manual changes to `dhcpcd.conf` with RaspAP's [default configuration](https://github.com/billz/raspap-webgui/tree/master/config), depending on which functions you use in the UI.
+
+Also, be aware that external WiFi adapters (ie, USB "dongles") vary greatly in terms of hardware capabilities and driver support. Many are of poor quality and not worth the trouble, unfortunately. 
