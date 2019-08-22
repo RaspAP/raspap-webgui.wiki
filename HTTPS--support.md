@@ -28,6 +28,7 @@ The local CA is now installed in the system trust store! ⚡️
 ```
 2. Generate a certificate for `raspap.local`:
 ```
+cd /home/pi
 mkcert raspap.local "*.raspap.local" raspap.local
 ```
 ... and look for output like this:
@@ -44,7 +45,6 @@ The certificate is at "./raspap.local+2.pem" and the key at "./raspap.local+2-ke
 ```
 3. Next, combine the private key and certificate:
 ```
-cd /home/pi
 cat raspap.local+2-key.pem raspap.local+2.pem > raspap.local.pem
 ```
 4. Create a directory for the combined `.pem` file in lighttpd:
