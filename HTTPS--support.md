@@ -54,7 +54,7 @@ sudo mkdir /etc/lighttpd/ssl
 5. Set permissions and move the `.pem` file:
 ```
 chmod 400 /home/pi/raspap.local.pem
-sudo mv home/pi/raspap.local.pem /etc/lighttpd/ssl
+sudo mv /home/pi/raspap.local.pem /etc/lighttpd/ssl
 ```
 6. Edit the lighttpd configuration:
 ```
