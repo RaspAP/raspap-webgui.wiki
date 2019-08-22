@@ -101,13 +101,15 @@ Jul 01 11:56:15 raspap systemd[1]: Started Lighttpd Daemon.
 ```
 sudo cp /home/pi/.local/share/mkcert/rootCA.pem /var/www/html
 ```
-10. Open a browser and enter the address: https://raspap.local/rootCA.pem. Accept the unsafe warning in the browser and download the root certificate to your client. Add the root certificate to your system keychain. 
+10. Open a browser and enter the address: http://raspap.local/rootCA.pem. Download the root certificate to your client and add it to your system keychain. Examples below illustrate this process on OSX:
 
 ![](https://i.imgur.com/RCJJPYL.png)
 
 Be sure to set this certificate to "Always trust" to avoid browser warnings. 
 
-Enjoy an encrypted SSL connection to RaspAP 😎   
+![](https://i.imgur.com/Lx8Plqi.png)
+
+Finally, enter the address https://raspap.local in your browser. Enjoy an encrypted SSL connection to RaspAP 😎   
 
 ### Mobile devices
 For the certificates to be trusted on mobile devices and remote clients, you will have to install the root CA using the method described above. Alternatively, on iOS, you can either use AirDrop or email the CA to yourself. After installing it, be sure to enable full trust. 
