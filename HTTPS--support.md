@@ -71,6 +71,16 @@ $SERVER["socket"] == ":443" {
   server.document-root = "/var/www/html"
 }
 ```
+
+Optionally, you can redirect all HTTP requests to HTTPS like so:
+```
+$SERVER["socket"] == ":80" {
+  $HTTP["host"] =~ "(.*)" {
+    url.redirect = ( "^/(.*)" => "https://%1/$1" )
+  }
+}
+```
+
 7. Restart the lighttpd service:
 ```
 sudo systemctl restart lighttpd
