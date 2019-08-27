@@ -1,5 +1,6 @@
 This has been written to address some frequently encountered issues among users of RaspAP.
 
+* [What do all these settings in the UI do? Changing them seems to have no effect.](#settings)
 * [My custom rc.local/networking configuration/wpa configuration is gone!](#custom)
 * [How do I remove RaspAP?](#uninstall)
 * [What are the steps to upgrade RaspAP?](#upgrade)
@@ -10,6 +11,15 @@ This has been written to address some frequently encountered issues among users 
 * [Why can't I access wireless mode 'N' (802.11n)?](#wireless-mode)
 * [How do I prepare the SD card to connect to WiFi in headless mode?](#headless-mode)
 * [Can I use wlan0 and wlan1 rather than eth0 for my AP?](#interfaces)
+
+### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
+RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
+
+![](https://i.imgur.com/q1RflMy.png)
+
+For example, two of the best starting points for understanding `hostapd` (the service that implements 802.11 AP management) include the [hostapd Linux documentation page](https://wireless.wiki.kernel.org/en/users/Documentation/hostapd) and [hostapd Wifi homepage](https://w1.fi/cgit/hostap/plain/hostapd/hostapd.conf).
+
+**Important:** After you choose **Save settings** for `hostapd` or `dhcpcd`, these services _must_ be stopped and restarted for your changes to take effect. If you're not sure if your AP is behaving as expected, enable logging in the **Advanced** options of **Configure hotspot** and check the output.
 
 ### <a name="custom"></a>My custom rc.local/networking configuration/wpa configuration is gone!
 Currently, RaspAP generates a few of its own files so that it starts with a known configuration. Your custom configurations haven't been lost however, they've been moved to the backups directory in `/etc/raspap/backups`.
