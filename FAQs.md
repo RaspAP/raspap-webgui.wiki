@@ -1,4 +1,4 @@
-This has been written to address some frequently encountered issues among users of RaspAP.
+This has been written to address some frequently asked questions among users of RaspAP.
 
 * [What do all these settings in the UI do? Changing them seems to have no effect.](#settings)
 * [My custom rc.local/networking configuration/wpa configuration is gone!](#custom)
@@ -11,6 +11,7 @@ This has been written to address some frequently encountered issues among users 
 * [Why can't I access wireless mode 'N' (802.11n)?](#wireless-mode)
 * [How do I prepare the SD card to connect to WiFi in headless mode?](#headless-mode)
 * [Can I use wlan0 and wlan1 rather than eth0 for my AP?](#interfaces)
+* [Can I use RaspAP as a monitor only, without changing my configuration?](#monitor)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -182,3 +183,6 @@ nohook wpa_supplicant
 **Important:** Take note that it's possible to overwrite your manual changes to `dhcpcd.conf` with RaspAP's [default configuration](https://github.com/billz/raspap-webgui/tree/master/config), depending on which functions you use in the UI.
 
 Also, be aware that external WiFi adapters (ie, USB "dongles") vary greatly in terms of hardware capabilities and driver support. Many are of poor quality and not worth the trouble. Please [read this](https://github.com/billz/raspap-webgui/wiki/Reporting-issues) before reporting a bug.
+
+### <a name="monitor"></a>Can I use RaspAP as a monitor only, without changing my configuration?
+Yes, RaspAP has support for a so-called "monitor mode". In `config.php` change the setting `RASPI_MONITOR_ENABLED` to `true`. This disables the ability to modify settings, start/stop daemons, shutdown or reboot the RPi. RaspAP will continue to report interface statistics, service settings and data usage as normal. 
