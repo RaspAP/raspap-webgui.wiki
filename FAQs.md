@@ -12,6 +12,7 @@ This has been written to address some frequently asked questions among users of 
 * [How do I prepare the SD card to connect to WiFi in headless mode?](#headless-mode)
 * [Can I use wlan0 and wlan1 rather than eth0 for my AP?](#interfaces)
 * [Can I use RaspAP as a monitor only, without changing my configuration?](#monitor)
+* [WiFi scanning doesn't work. Help!](#scanning)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -186,3 +187,18 @@ Also, be aware that external WiFi adapters (ie, USB "dongles") vary greatly in t
 
 ### <a name="monitor"></a>Can I use RaspAP as a monitor only, without changing my configuration?
 Yes, RaspAP has support for a so-called "monitor mode". In `config.php` change the setting `RASPI_MONITOR_ENABLED` to `true`. This disables the ability to modify settings, start/stop daemons, shutdown or reboot the RPi. RaspAP will continue to report interface statistics, service settings and data usage as normal. 
+
+### <a name="scanning"></a>WiFi scanning doesn't work. Help!
+On some configurations, the **Configure WiFi client** panel may appear empty. This project uses the `wpa_supplicant` command line client `wpa_cli` to populate a list of available wireless networks. If you can't execute this from the shell, neither can the web UI. For example, the results of this command:
+
+```
+sudo wpa_cli -i wlan0 scan_results
+Failed to connect to non-global ctrl_ifname: wlan0  error: No such file or directory
+```
+...almost always indicate a problem with the socket used to communicate with `wpa_supplicant`. You may also encounter errors such as "Could not connect to wpa_supplicant: wlan0 - re-trying". If this happens, reinitialize the socket with:
+
+```
+sudo wpa_supplicant -B -Dnl80211,wext -c/etc/wpa_supplicant/wpa_supplicant.conf -iwlan0
+```
+
+...substituting `wlan0` with your wireless interface, if necessary. You should then be able to perform scans as expected.
