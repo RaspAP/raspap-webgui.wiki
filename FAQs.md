@@ -13,6 +13,7 @@ This has been written to address some frequently asked questions among users of 
 * [Can I use wlan0 and wlan1 rather than eth0 for my AP?](#interfaces)
 * [Can I use RaspAP as a monitor only, without changing my configuration?](#monitor)
 * [WiFi scanning doesn't work. Help!](#scanning)
+* [Can the Quick Installer accept the default options without prompting me?](#unattended)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -202,3 +203,12 @@ sudo wpa_supplicant -B -Dnl80211,wext -c/etc/wpa_supplicant/wpa_supplicant.conf 
 ```
 
 ...substituting `wlan0` with your wireless interface, if necessary. You should then be able to perform scans as expected.
+
+### <a name="unattended"></a> Can the Quick Installer accept the default options without prompting me?
+Yes, the Quick Installer supports a non-interactive mode to support unattended setups. This mode assumes "yes" as an answer to all prompts. You may do an unattended install of RaspAP by appending the `--yes` command-line option, like so:
+
+```
+wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap --yes
+```
+
+The options `-y` or `--assume-yes` are also accepted and have the same result. 
