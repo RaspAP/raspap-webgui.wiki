@@ -14,6 +14,7 @@ This has been written to address some frequently asked questions among users of 
 * [Can I use RaspAP as a monitor only, without changing my configuration?](#monitor)
 * [WiFi scanning doesn't work. Help!](#scanning)
 * [Can the Quick Installer accept the default options without prompting me?](#unattended)
+* [Can I configure an alternate port for RaspAP's web service?](#webport)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -212,3 +213,15 @@ wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap --yes
 ```
 
 The options `-y` or `--assume-yes` are also accepted and have the same result. 
+
+### <a name="webport"></a>Can I configure an alternate port for RaspAP's web service?
+Yes, changing lighttpd's default port is trivial. Edit `/etc/lighttpd/lighttpd.conf` and change the following line:
+
+```
+server.port                 = 8080
+```
+then give the service a kick...
+```
+sudo systemctl restart lighttpd.service
+```
+You can then access RaspAP as before with the new port number in the URI, for example, http://raspberrypi.local:8080. This will allow you run another web server alongside lighttpd, if that is your goal. 
