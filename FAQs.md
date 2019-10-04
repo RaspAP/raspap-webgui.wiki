@@ -174,14 +174,17 @@ Change the following setting in `includes/config.php` to `wlan1`:
 define('RASPI_WIFI_CLIENT_INTERFACE', 'wlan1')
 ```
 
-...add the following to `/etc/dhcpcd.conf`:
+add the following to `/etc/dhcpcd.conf`:
 ```
 interface wlan0
 static ip_address=10.3.141.1/24
 static domain_name_servers=1.1.1.1
 nohook wpa_supplicant
 ```
-...and finally restart hostapd.
+and finally restart hostapd:
+```
+sudo systemctl restart hostapd.service
+```
 
 **Important:** Take note that it's possible to overwrite your manual changes to `dhcpcd.conf` with RaspAP's [default configuration](https://github.com/billz/raspap-webgui/tree/master/config), depending on which functions you use in the UI.
 
