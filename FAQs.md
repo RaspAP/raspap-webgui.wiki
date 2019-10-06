@@ -34,11 +34,11 @@ Feel free to SSH in to restore those files to their rightful position, however, 
 We have provided an uninstall script to remove RaspAP cleanly, and also restore any backups of your configuration that were created when RaspAP was installed. The uninstall script is located in `installers/uninstall.sh`.
 
 ### <a name="upgrade"></a>What are the steps to upgrade RaspAP?
-Upgrading your current install to a **specific release** is very straightforward. For example, to upgrade to the current release [version 1.6](https://github.com/billz/raspap-webgui/releases/tag/1.6), enter the following in the RaspAP install folder (default location is `/var/www/html`):
+Upgrading your current install to a **specific release** is very straightforward. For example, to upgrade to the current release [version 1.6.1](https://github.com/billz/raspap-webgui/releases/tag/1.6.1), enter the following in the RaspAP install folder (default location is `/var/www/html`):
 
 ```
 sudo git fetch --tags
-sudo git checkout tags/1.6
+sudo git checkout tags/1.6.1
 ```
 A tag is a pointer that isn't connected to the main development tree that git knows about. As a result, git will reply that you're in a 'detached HEAD' state. This isn't a big deal, it just means that you have a specific version of the code that isn't connected to the git tree.
 
