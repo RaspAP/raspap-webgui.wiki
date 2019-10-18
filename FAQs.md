@@ -38,11 +38,11 @@ sudo installers/uninstall.sh
 ```
 
 ### <a name="upgrade"></a>What are the steps to upgrade RaspAP?
-Upgrading your current install to a **specific release** is very straightforward. For example, to upgrade to the current release [version 1.6.1](https://github.com/billz/raspap-webgui/releases/tag/1.6.1), enter the following in the RaspAP install folder (default location is `/var/www/html`):
+Upgrading your current install to a **specific release** is very straightforward. For example, to upgrade to the current release [version 1.6.2](https://github.com/billz/raspap-webgui/releases/tag/1.6.2), enter the following in the RaspAP install folder (default location is `/var/www/html`):
 
 ```
 sudo git fetch --tags
-sudo git checkout tags/1.6.1
+sudo git checkout tags/1.6.2
 ```
 A tag is a pointer that isn't connected to the main development tree that git knows about. As a result, git will reply that you're in a 'detached HEAD' state. This isn't a big deal, it just means that you have a specific version of the code that isn't connected to the git tree.
 
@@ -55,7 +55,7 @@ sudo git pull origin master
 Whichever method you choose (specific release or latest updates), your RaspAP configuration won't be changed.
 
 ### <a name="nowifi"></a>RaspAP control panel works but there is no WiFi after reboot.
-This problem is often caused when another program tries to re-configure hostapd at startup. It may also occur when your RPi is configured as both a WiFi client and access point. To address this, RaspAP has added a `systemd` init service to bring up networking services in a predictable order and timing after the Linux kernel is booted. You can check the status of this service with:
+This problem often occurs when another program tries to reconfigure hostapd at startup. It can also happen when your RPi is configured as both a WiFi client and access point, known as a 'managed mode' AP. To address this, RaspAP has added a `systemd` init service to bring up networking services in a predictable order and timing after the Linux kernel is booted. You can check the status of this service with:
 
 ```
 sudo systemctl status raspap.service
