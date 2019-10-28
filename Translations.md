@@ -47,19 +47,16 @@ The following translations are currently maintained by the project:
 | Svenska | sv_SE.UTF-8 |
 | Nederlands | nl_NL.UTF-8 |
 | 简体中文 (Chinese simplified) | zh_CN.UTF-8 |
+| Indonesian | id_ID.UTF-8 |
+| 한국어 (Korean) | ko_KR.UTF-8 |
+| 日本語 (Japanese) | ja_JP.UTF-8 |
+| Tiếng Việt | vi_VN.UTF-8 |
 | Čeština | cs_CZ.UTF-8 |
 | Русский | ru_RU.UTF-8 |
 | Español | es_MX.UTF-8 |
 | Finnish | fi_FI.UTF-8 |
 | Sinhala | si_LK.UTF-8 |
 | Türkçe  | tr_TR.UTF-8 |
-
-A short list of desired translations include:
- 
-* 한국어
-* 日本語
-* Indonesian
-* Tiếng Việt
 
 We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator (see below).
 
