@@ -34,6 +34,12 @@ Once you've configured a locale on your system, RaspAP will read the `HTTP_ACCEP
 
 ![](https://i.imgur.com/mvB1lXf.png)
 
+**Important**: If you configured a new locale after installing RaspAP, you must restart lighttpd for the changes to take effect:
+
+```
+sudo systemctl restart lighttpd.service
+```
+
 ### Supported languages 
 
 The following translations are currently maintained by the project: 
