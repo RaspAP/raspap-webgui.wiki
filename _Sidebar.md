@@ -3,5 +3,5 @@
 * [FAQs](FAQs)
 * [Translations](Translations)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
-* [HTTPS support](HTTPS--support)
+* [SLL (Manual steps)](HTTPS--support)
 * [Reporting issues](Reporting-issues)
