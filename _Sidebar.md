@@ -2,5 +2,6 @@
 * [Home](Home)
 * [FAQs](FAQs)
 * [Translations](Translations)
+* [SSL certificates (Quick Installer)](SSL-certificates-(Quick-Installer))
 * [HTTPS support](HTTPS--support)
 * [Reporting issues](Reporting-issues)
