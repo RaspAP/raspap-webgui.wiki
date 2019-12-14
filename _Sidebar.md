@@ -4,5 +4,5 @@
 * [Quick Installer usage](Quick-Installer-usage)
 * [Translations](Translations)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
-* [SLL (Manual steps)](HTTPS--support)
+* [SSL (Manual steps)](HTTPS--support)
 * [Reporting issues](Reporting-issues)
