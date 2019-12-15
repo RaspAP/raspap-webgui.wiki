@@ -204,7 +204,16 @@ On some configurations, the **Configure WiFi client** panel may appear empty. Th
 sudo wpa_cli -i wlan0 scan_results
 Failed to connect to non-global ctrl_ifname: wlan0  error: No such file or directory
 ```
-...indicate a problem with the socket used to communicate with `wpa_supplicant`. You may also encounter errors such as "Could not connect to wpa_supplicant: wlan0 - re-trying". If this happens, reinitialize the socket with:
+indicate a problem with the socket used to communicate with `wpa_supplicant`. You may also encounter errors such as "Could not connect to wpa_supplicant: wlan0 - re-trying".
+
+If this happens, first check the contents of `wpa_supplicant` with `sudo cat etc/wpa_supplicant/wpa_supplicant.conf`. You should see, at minimum, the following:
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+```
+
+The above is present on clean installs of Raspbian. If you've made changes to this file, ensure that these lines appear first. Next, reinitialize the socket with:
 
 ```
 sudo wpa_supplicant -B -Dnl80211,wext -c/etc/wpa_supplicant/wpa_supplicant.conf -iwlan0
