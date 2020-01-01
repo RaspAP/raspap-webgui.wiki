@@ -18,6 +18,7 @@ This has been written to address some frequently asked questions among users of 
 * [OpenVPN fails to start and/or I have no internet. Help!](#openvpn)
 * [How do I exclude NAT rules from IP traffic on localhost?](#iptables)
 * [Why is the 802.11ac 5GHz option disabled in Configure hotspot?](#80211ac)
+* [I think my country allows 5 GHz AP channels. Can I test this?](#wificountries)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -302,3 +303,15 @@ hostapd: Could not set channel for kernel driver
 
 In testing, stable AP's on the RPi's supported AC channels were only reliably obtained with 'US' as the regulatory domain. To get a list of the supported channels on your RPi for the 2.4 and 5 GHz bands, use `iw phy phy0 channels`. Refer to [this issue](https://github.com/billz/raspap-webgui/issues/450#issuecomment-569343686).
 
+### <a name="wificountries"></a>I think my country allows 5 GHz AP channels. Can I test this?
+
+Yes, you can. In the spirit of experimentation and discovery, this project makes it easy to override RaspAP's [default configuration](https://github.com/billz/raspap-webgui/wiki/Reporting-issues#default-settings). The file [wireless.json](https://github.com/billz/raspap-webgui/blob/master/config/wireless.json) contains the regulatory domains and channels for the 2.4 and 5 GHz bands. Add a valid ISO Alpha-2 country code to the list of `5Ghz_max48ch` countries and save the file. Next, edit `includes/config.php` and add the same country to this constant:
+
+```
+// Constant for the 5GHz wireless regulatory domain
+define('RASPI_5GHZ_ISO_ALPHA2', array('US'));
+``` 
+
+The **Configure hotspot** page will now let you select AC as a wireless mode option for your country. If you succeed in creating a stable AP, feel free to share your results in [this issue](https://github.com/billz/raspap-webgui/issues/450).
+
+**Note:** bug reports like "AC doesn't work" and/or troubleshooting requests will not be considered. No hard feelings.
