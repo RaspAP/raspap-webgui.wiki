@@ -17,6 +17,7 @@ This has been written to address some frequently asked questions among users of 
 * [Can I configure an alternate port for RaspAP's web service?](#webport)
 * [OpenVPN fails to start and/or I have no internet. Help!](#openvpn)
 * [How do I exclude NAT rules from IP traffic on localhost?](#iptables)
+* [Why is the 802.11ac 5GHz option disabled in Configure hotspot?](#80211ac)
 
 ### <a name="settings"></a>What do all these settings in the UI do? Changing them seems to have no effect.
 RaspAP manipulates several daemons, services and helper programs behind the scenes for you. In the footer of each management panel is a helpful "Information provided by..." label. These indicate which Linux daemon and/or program is being modified by the UI. Learning what these services are and how they work will go a long way toward demystifying things.
@@ -283,3 +284,21 @@ Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
    2422 158K MASQUERADE all -- * * 0.0.0.0/0 0.0.0.0/0
 ```
 Refer to [this issue](https://github.com/billz/raspap-webgui/issues/333#issue-454352554).
+
+### <a name="80211ac"></a> Why is the 802.11ac 5GHz wireless mode option disabled in Configure hotspot?
+**Short answer:** there are two small configurations you must do with your RPi. First, configure your RPi's wireless regulatory domain for 'US' with `sudo iw reg set US`. Next, on the **Advanced** tab of **Configure hotspot**, choose 'United States' from the country code select and save settings. You can now select AC from the wireless mode select on the **Basic** tab.
+
+Choosing the AC wireless mode will populate the supported 5 GHz channels for you.
+
+**Long answer:** AC support is not simply a function of the RPi 3B+/4's hardware capabilities. It must also take into account regulatory restrictions of the wireless spectrum. The regulatory info for brcmfmac, the kernel driver that supports the Broadcom wireless chipset, is embedded in the firmware. There are lots of [international issues with Wifi](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_or_5.8_GHz_(802.11a/h/j/n/ac/ax)) that restrict channel use, transmission power, etc. on a per-country basis. As a result, only combinations of certain frequencies (channels) and countries are capable of hosting an AC access point with the RPi's wireless adapter. 
+
+
+If the country configured on your RPi does not allow use of a particular segment of the 5 GHz wireless spectrum, an AC configured AP will fail to start. Errors like these are common:
+
+```
+nl80211: Failed to set channel (freq=5180): -22 (Invalid argument)
+hostapd: Could not set channel for kernel driver
+```
+
+In testing, stable AP's on the RPi's supported AC channels were only reliably obtained with 'US' as the regulatory domain. To get a list of the supported channels on your RPi for the 2.4 and 5 GHz bands, use `iw phy phy0 channels`. Refer to [this issue](https://github.com/billz/raspap-webgui/issues/450#issuecomment-569343686).
+
