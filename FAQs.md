@@ -287,7 +287,7 @@ Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
 Refer to [this issue](https://github.com/billz/raspap-webgui/issues/333#issue-454352554).
 
 ### <a name="80211ac"></a> Why is the 802.11ac 5GHz wireless mode option disabled in Configure hotspot?
-**Short answer:** because of wireless regulatory restrictions. There are two small configurations you must do with your RPi to enable AC. First, configure your RPi's wireless regulatory domain with `sudo iw reg set US`. Next, on the **Advanced** tab of **Configure hotspot**, choose "United States" as the country code and save settings. You can now choose 802.11ac from the wireless mode select on the **Basic** tab.
+**Short answer:** because of wireless regulatory restrictions. If the AC option is disabled on your RPi, there are two small configuration changes you can make to enable it. First, configure your RPi's wireless regulatory domain with `sudo iw reg set US`. Next, on the **Advanced** tab of **Configure hotspot**, choose "United States" as the country code and save settings. You can now choose 802.11ac from the wireless mode select on the **Basic** tab.
 
 Choosing the AC wireless mode will populate the supported 5 GHz channels for you.
 
