@@ -291,6 +291,8 @@ Refer to [this issue](https://github.com/billz/raspap-webgui/issues/333#issue-45
 
 Choosing the AC wireless mode will populate the supported 5 GHz channels for you.
 
+![](https://i.imgur.com/ZAxB8Wf.png)
+
 **Long answer:** AC support is not simply a function of the RPi 3B+/4's hardware capabilities. It must also take into account regulatory restrictions of the wireless spectrum. The regulatory info for brcmfmac, the kernel driver that supports the Broadcom wireless chipset, is embedded in the firmware. There are lots of [international issues with Wifi](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_or_5.8_GHz_(802.11a/h/j/n/ac/ax)) that restrict channel use, transmission power, etc. on a per-country basis. As a result, only combinations of certain frequencies (channels) and countries are capable of hosting an AC access point with the RPi's wireless adapter. 
 
 
@@ -314,4 +316,4 @@ define('RASPI_5GHZ_ISO_ALPHA2', array('US'));
 
 The **Configure hotspot** page will now let you select AC as a wireless mode option for your country. If you succeed in creating a stable AP, feel free to share your results in [this issue](https://github.com/billz/raspap-webgui/issues/450).
 
-**Note:** bug reports like "AC doesn't work" and/or troubleshooting requests will not be considered. No hard feelings.
+**Note:** it is recommended to monitor logs such as `dmesg` and the hostapd error log (available in the **Logfile output** tab of RaspAP) while doing this. Bug reports like "AC doesn't work" and/or troubleshooting requests will not be considered. No hard feelings.
