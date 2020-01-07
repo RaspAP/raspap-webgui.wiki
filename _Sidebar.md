@@ -1,6 +1,7 @@
 ![RaspAP-logo](https://i.imgur.com/sQgXm1z.png)
 * [Home](Home)
 * [FAQs](FAQs)
+* [Manual installation](Manual-installation)
 * [Quick Installer usage](Quick-Installer-usage)
 * [Translations](Translations)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
