@@ -63,6 +63,7 @@ The following translations are currently maintained by the project:
 | Finnish | fi_FI.UTF-8 |
 | Sinhala | si_LK.UTF-8 |
 | Türkçe  | tr_TR.UTF-8 |
+| ελληνικό | el_GR.UTF-8 |
 
 We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator (see below).
 
