@@ -118,7 +118,7 @@ sudo apt-get install openvpn
 sudo sed -i "s/\('RASPI_OPENVPN_ENABLED', \)false/\1true/g" /var/www/html/includes/config.php
 sudo systemctl enable openvpn-client@client
 ```
-(Optional) Create OpenVPN auth control scripts and set permissions
+(Optional) Create OpenVPN auth control scripts, set ownership and permissions
 ```
 sudo mkdir /etc/raspap/openvpn
 sudo cp /var/www/html/installers/configauth.sh /etc/raspap/openvpn
