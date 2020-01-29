@@ -2,6 +2,7 @@ This has been written to address some frequently asked questions among users of 
 
 * [What do all these settings in the UI do? Changing them seems to have no effect.](#settings)
 * [My custom rc.local/networking configuration/wpa configuration is gone!](#custom)
+* [I changed the admin password and forgot what it was. Help!](#password)
 * [How do I remove RaspAP?](#uninstall)
 * [What are the steps to upgrade RaspAP?](#upgrade)
 * [RaspAP control panel works but there is no WiFi after reboot.](#nowifi)
@@ -34,6 +35,9 @@ For example, two of the best starting points for understanding `hostapd` (the se
 Currently, RaspAP generates a few of its own files so that it starts with a known configuration. Your custom configurations haven't been lost however, they've been moved to the backups directory in `/etc/raspap/backups`.
 
 Feel free to SSH in to restore those files to their rightful position, however, you may need to ensure that the RaspAP modifications are applied to your own custom configurations.
+
+### <a name="password"></a>I changed the admin password and forgot what it was. Help!
+Login credentials are stored in `/etc/raspap/raspap.auth`. The password is encrypted and cannot be edited manually. However, deleting this file with `sudo rm /etc/raspap/raspap.auth` will restore the default admin password.
 
 ### <a name="uninstall"></a>How do I remove RaspAP?
 We have provided an uninstall script to remove RaspAP cleanly, and also restore any backups of your configuration that were created when RaspAP was installed. The uninstall script is located in `installers/uninstall.sh`. To start the uninstaller, simply run the following from the project root folder (usually `/var/www/html`):
@@ -326,6 +330,6 @@ In practice, this can be quite difficult due to interference on the 2.4 GHz band
 20/40 MHz operation not permitted on channel pri=3 sec=7 based on overlapping BSSes
 ```
 
-For more information on optimizing 802.11n, check out this [excellent resource](https://www.lmi.net/wp-content/uploads/Optimizing_802.11n.pdf).
+For more information on optimizing 802.11n, refer to this [resource](https://www.lmi.net/wp-content/uploads/Optimizing_802.11n.pdf).
 
 Generally speaking, the 5 GHz band has substantially greater capacity due to more non-overlapping radio channels and less radio interference as compared to the 2.4 GHz band. 
