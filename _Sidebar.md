@@ -4,6 +4,7 @@
 * [Manual installation](Manual-installation)
 * [Quick Installer usage](Quick-Installer-usage)
 * [Translations](Translations)
+* [Captive portal setup](Captive-portal-setup)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
 * [SSL (Manual steps)](SSL-(Manual-steps))
 * [Reporting issues](Reporting-issues)
