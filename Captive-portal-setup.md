@@ -88,3 +88,5 @@ Feb 11 09:19:46 raspberrypi nodogsplash[10538]: [5][Tue Feb 11 09:19:46 2020][10
 8. Connect a client to RaspAP's hotspot. You should now see nodogsplash's captive portal screen:
 
 ![captive portal screen](https://i.imgur.com/qS9mgTr.png)
+
+9. Optional: you can customize the captive portal screen by modifying the file located at `/etc/nodogsplash/htdocs/splash.html`. 
