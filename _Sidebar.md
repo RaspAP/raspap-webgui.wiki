@@ -7,5 +7,5 @@
 * [Captive portal setup](Captive-portal-setup)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
 * [SSL (Manual steps)](SSL-(Manual-steps))
-* [Mini PiTFT stats display](Mini-PiTFT-stats-display)
+* [Mini PiTFT display](Mini-PiTFT-stats-display)
 * [Reporting issues](Reporting-issues)
