@@ -9,4 +9,5 @@
 * [Mini PiTFT display](Mini-PiTFT-stats-display)
 * [Captive portal setup](Captive-portal-setup)
 * [Translations](Translations)
+* [Development process](Development-process)
 * [Reporting issues](Reporting-issues)
