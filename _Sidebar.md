@@ -3,6 +3,7 @@
 * [FAQs](FAQs)
 * [Manual installation](Manual-installation)
 * [Quick Installer usage](Quick-Installer-usage)
+* [Ad blocking (Beta)](Ad-blocking-(Beta))
 * [Bridged AP mode](Bridged-AP-mode)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
 * [SSL (Manual steps)](SSL-(Manual-steps))
