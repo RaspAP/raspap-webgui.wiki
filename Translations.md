@@ -71,7 +71,7 @@ We are certainly not limited to the above. If you are willing and able to transl
 RaspAP now has a translation [project home at Crowdin](https://crowdin.com/project/raspap). This is the place to go for all volunteers who would like to contribute to our ongoing translation efforts. If you'd like to be among the volunteers who help translate RaspAP, please read the following.
 
 ### How to become a translator
-If you want to join RaspAP's translators, start by signing up for a free account at [Crowdin](https://crowdin.com/). 
+The process is very straightforward. Start by signing up for a free account at [Crowdin](https://crowdin.com/). 
 
 ![Crowdin](https://i.imgur.com/578Yv4P.png)
 
