@@ -56,6 +56,12 @@ Alternatively, if you want the latest _bleeding edge_ commits from the master br
 sudo git checkout master
 sudo git pull origin master
 ```
+
+Finally, give the lighttpd service a kick with:
+```
+sudo systemctl restart lighttpd.service
+```
+
 Whichever method you choose (specific release or latest updates), your RaspAP configuration won't be changed.
 
 ## <a name="nowifi"></a>RaspAP control panel works but there is no WiFi after reboot.
