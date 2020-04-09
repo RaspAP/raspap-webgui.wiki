@@ -61,14 +61,13 @@ The following translations are currently maintained by the project:
 | Русский | ru_RU.UTF-8 |
 | Español | es_MX.UTF-8 |
 | Finnish | fi_FI.UTF-8 |
-| Sinhala | si_LK.UTF-8 |
 | Türkçe  | tr_TR.UTF-8 |
 | ελληνικό | el_GR.UTF-8 |
 
-We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator (see below).
+We are certainly not limited to the above. If you are willing and able to translate RaspAP in your language, you will be credited as the original translator.
 
-## Contributing a translation
-RaspAP now has a translation [project home at Crowdin](https://crowdin.com/project/raspap). This is the place to go for all volunteers who would like to contribute to our ongoing translation efforts. If you'd like to be among the volunteers who help translate RaspAP, please read the following.
+## Contributing to a translation
+RaspAP now has a translation [project home at Crowdin](https://crowdin.com/project/raspap). This is the place to go for all volunteers who would like to contribute to our ongoing translation efforts. 
 
 ### How to become a translator
 The process is very straightforward. Start by signing up for a free account at [Crowdin](https://crowdin.com/). 
