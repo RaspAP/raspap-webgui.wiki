@@ -47,6 +47,7 @@ The following translations are currently maintained by the project:
 | Language | Locale | 
 |---|---|
 | Deutsch  | de_DE.UTF-8 |
+| Dansk  | da_DK.UTF-8 |
 | Français  | fr_FR.UTF-8 |
 | Italiano | it_IT.UTF-8 |
 | Português | pt_BR.UTF-8 |
