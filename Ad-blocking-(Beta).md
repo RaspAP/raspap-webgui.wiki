@@ -2,8 +2,8 @@ RaspAP is introducing a new feature to block DNS requests for ads, trackers and 
 
 In the best of times, ads are usually just annoying. When access to online services is hampered by requests for ads, the best tool in our arsenal is DNS blacklisting. RaspAP already uses `dnsmasq` to manage both DHCP and DNS, so implementing ad blocking was fairly straightforward.
 
-## Participating in the public beta
-As a beta feature, we invite testing and encourage feedback from users of RaspAP. To enable ad blocking, simply respond with 'Y' or press [Enter] when prompted by the installer:
+## Enabling DNS blacklisting
+As a beta feature, we invite testing and encourage feedback from users of RaspAP. To enable ad blocking with DNS blacklists, simply respond with 'Y' or press [Enter] when prompted by the installer:
 
 ```
 Install ad blocking and enable list management? [Y/n]
