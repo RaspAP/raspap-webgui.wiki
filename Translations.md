@@ -53,6 +53,7 @@ The following translations are currently maintained by the project:
 | Português | pt_BR.UTF-8 |
 | Svenska | sv_SE.UTF-8 |
 | Nederlands | nl_NL.UTF-8 |
+| 正體中文 (Chinese traditional) | zh_TW.UTF-8 |
 | 简体中文 (Chinese simplified) | zh_CN.UTF-8 |
 | Indonesian | id_ID.UTF-8 |
 | 한국어 (Korean) | ko_KR.UTF-8 |
