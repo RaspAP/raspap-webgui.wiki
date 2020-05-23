@@ -7,6 +7,7 @@
 * [Bridged AP mode](Bridged-AP-mode)
 * [SSL (Quick Installer)](SSL-certificates-(Quick-Installer))
 * [SSL (Manual steps)](SSL-(Manual-steps))
+* [RPi Zero W AP-STA mode](RPi-Zero-W-AP-STA-mode)
 * [Mini PiTFT display](Mini-PiTFT-stats-display)
 * [Captive portal setup](Captive-portal-setup)
 * [Translations](Translations)
