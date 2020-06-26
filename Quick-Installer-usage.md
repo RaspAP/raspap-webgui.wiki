@@ -32,5 +32,8 @@ curl -sL https://install.raspap.com | bash -s -- --repo foo/bar --branch my-feat
 #### -h, --help
 Outputs these usage notes and exits.
 
+#### -u, --upgrade
+Upgrades an existing installation to the latest release version.
+
 #### -v, --version
 Queries the Github API, outputs the latest RaspAP release version and exits.
