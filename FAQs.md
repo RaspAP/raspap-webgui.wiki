@@ -1,4 +1,8 @@
-This has been written to address some frequently asked questions among users of RaspAP.
+This wiki page has been sunsetted in favor of [RaspAP Docs](https://docs.raspap.com/). You will find an updated FAQ at:
+
+### https://docs.raspap.com/faq/
+
+___
 
 * [My wifi network disappeared and I can't access the webgui. Help!](#access)
 * [What do all these settings in the UI do? Changing them seems to have no effect.](#settings)
