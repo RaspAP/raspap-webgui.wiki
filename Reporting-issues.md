@@ -1,3 +1,9 @@
+This wiki page has been sunsetted in favor of [RaspAP Docs](https://docs.raspap.com/). You will find an updated page at:
+
+### https://docs.raspap.com/issues/
+___
+
+
 ## Preamble
 RaspAP is free software. It is delivered to you, at no cost, and with no guarantee. The [community of developers](https://github.com/billz/raspap-webgui/graphs/contributors) who contribute to this project make every effort to deliver defect-free code. That said, no software is perfect. You can help us improve this project by accurately describing your issue.
 
